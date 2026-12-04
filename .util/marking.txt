@@ -2,10 +2,13 @@
 platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0
 rootdir: /home/runner/work/Assessment-Fundamentals-Week-2/Assessment-Fundamentals-Week-2
 plugins: platformdirs-4.14.9
-collected 16 items / 1 error
+collected 24 items
 
-!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-=============================== 1 error in 0.13s ===============================
+Level-1/test_one_task.py .........                                       [ 37%]
+Level-2/test_two_task.py .......                                         [ 66%]
+Level-3/test_three_task.py ........                                      [100%]
+
+============================== 24 passed in 0.04s ==============================
 ************* Module task_one
 Level-1/task_one.py:10:63: C0303: Trailing whitespace (trailing-whitespace)
 Level-1/task_one.py:23:0: C0301: Line too long (103/100) (line-too-long)
@@ -35,17 +38,40 @@ Level-2/task_two.py:89:0: R0903: Too few public methods (1/2) (too-few-public-me
 Level-2/task_two.py:95:0: C0115: Missing class docstring (missing-class-docstring)
 Level-2/task_two.py:95:0: R0903: Too few public methods (1/2) (too-few-public-methods)
 ************* Module task_three
+Level-3/task_three.py:12:63: C0303: Trailing whitespace (trailing-whitespace)
+Level-3/task_three.py:31:0: C0301: Line too long (103/100) (line-too-long)
+Level-3/task_three.py:47:0: C0303: Trailing whitespace (trailing-whitespace)
+Level-3/task_three.py:82:0: C0303: Trailing whitespace (trailing-whitespace)
+Level-3/task_three.py:142:0: C0303: Trailing whitespace (trailing-whitespace)
 Level-3/task_three.py:1:0: C0114: Missing module docstring (missing-module-docstring)
-Level-3/task_three.py:17:0: C0115: Missing class docstring (missing-class-docstring)
-Level-3/task_three.py:17:0: R0903: Too few public methods (0/2) (too-few-public-methods)
-Level-3/task_three.py:25:0: C0115: Missing class docstring (missing-class-docstring)
-Level-3/task_three.py:27:23: W0621: Redefining name 'questions' from outer scope (line 41) (redefined-outer-name)
-Level-3/task_three.py:27:51: W0622: Redefining built-in 'type' (redefined-builtin)
-Level-3/task_three.py:25:0: R0903: Too few public methods (0/2) (too-few-public-methods)
-Level-3/task_three.py:33:0: C0115: Missing class docstring (missing-class-docstring)
-Level-3/task_three.py:35:23: W0621: Redefining name 'quiz' from outer scope (line 48) (redefined-outer-name)
-Level-3/task_three.py:33:0: R0903: Too few public methods (0/2) (too-few-public-methods)
+Level-3/task_three.py:5:34: W0622: Redefining built-in 'type' (redefined-builtin)
+Level-3/task_three.py:24:4: C0116: Missing function or method docstring (missing-function-docstring)
+Level-3/task_three.py:25:11: C0121: Comparison 'self.weighting == None' should be 'self.weighting is None' (singleton-comparison)
+Level-3/task_three.py:2:0: R0903: Too few public methods (1/2) (too-few-public-methods)
+Level-3/task_three.py:31:61: E0602: Undefined variable 'date' (undefined-variable)
+Level-3/task_three.py:44:41: E0602: Undefined variable 'date' (undefined-variable)
+Level-3/task_three.py:55:16: E0602: Undefined variable 'date' (undefined-variable)
+Level-3/task_three.py:68:4: C0116: Missing function or method docstring (missing-function-docstring)
+Level-3/task_three.py:74:4: C0116: Missing function or method docstring (missing-function-docstring)
+Level-3/task_three.py:74:37: W0622: Redefining built-in 'type' (redefined-builtin)
+Level-3/task_three.py:83:0: C0115: Missing class docstring (missing-class-docstring)
+Level-3/task_three.py:83:0: R0903: Too few public methods (1/2) (too-few-public-methods)
+Level-3/task_three.py:88:0: C0115: Missing class docstring (missing-class-docstring)
+Level-3/task_three.py:88:0: R0903: Too few public methods (1/2) (too-few-public-methods)
+Level-3/task_three.py:94:0: C0115: Missing class docstring (missing-class-docstring)
+Level-3/task_three.py:94:0: R0903: Too few public methods (1/2) (too-few-public-methods)
+Level-3/task_three.py:100:0: C0115: Missing class docstring (missing-class-docstring)
+Level-3/task_three.py:100:0: R0903: Too few public methods (0/2) (too-few-public-methods)
+Level-3/task_three.py:108:0: C0115: Missing class docstring (missing-class-docstring)
+Level-3/task_three.py:110:23: W0621: Redefining name 'questions' from outer scope (line 147) (redefined-outer-name)
+Level-3/task_three.py:110:51: W0622: Redefining built-in 'type' (redefined-builtin)
+Level-3/task_three.py:108:0: R0903: Too few public methods (0/2) (too-few-public-methods)
+Level-3/task_three.py:116:0: C0115: Missing class docstring (missing-class-docstring)
+Level-3/task_three.py:118:23: W0621: Redefining name 'quiz' from outer scope (line 154) (redefined-outer-name)
+Level-3/task_three.py:123:4: C0116: Missing function or method docstring (missing-function-docstring)
+Level-3/task_three.py:135:4: C0116: Missing function or method docstring (missing-function-docstring)
+Level-3/task_three.py:135:4: R1710: Either all return statements in a function should return an expression, or none of them should. (inconsistent-return-statements)
 
 ------------------------------------------------------------------
-Your code has been rated at 7.76/10 (previous run: 7.76/10, +0.00)
+Your code has been rated at 7.23/10 (previous run: 7.23/10, +0.00)
 
