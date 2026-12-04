@@ -1,6 +1,7 @@
 ============================= test session starts ==============================
-platform linux -- Python 3.14.0, pytest-8.4.2, pluggy-1.6.0
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0
 rootdir: /home/runner/work/Assessment-Fundamentals-Week-2/Assessment-Fundamentals-Week-2
+plugins: platformdirs-4.14.9
 collected 0 items / 3 errors
 
 !!!!!!!!!!!!!!!!!!! Interrupted: 3 errors during collection !!!!!!!!!!!!!!!!!!!!
