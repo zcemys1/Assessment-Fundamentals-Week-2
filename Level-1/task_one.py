@@ -1,5 +1,6 @@
 from datetime import date, datetime
 valid_type= ["multiple-choice","technical", "presentation" ]
+
 class Assessment:
     """A single assessment"""
     def __init__(self, name: str, type: str, score: float):
