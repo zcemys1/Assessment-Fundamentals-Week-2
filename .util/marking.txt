@@ -2,10 +2,10 @@
 platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0
 rootdir: /home/runner/work/Assessment-Fundamentals-Week-2/Assessment-Fundamentals-Week-2
 plugins: platformdirs-4.14.9
-collected 9 items / 2 errors
+collected 16 items / 1 error
 
-!!!!!!!!!!!!!!!!!!! Interrupted: 2 errors during collection !!!!!!!!!!!!!!!!!!!!
-============================== 2 errors in 0.10s ===============================
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+=============================== 1 error in 0.13s ===============================
 ************* Module task_one
 Level-1/task_one.py:10:63: C0303: Trailing whitespace (trailing-whitespace)
 Level-1/task_one.py:23:0: C0301: Line too long (103/100) (line-too-long)
@@ -16,11 +16,24 @@ Level-1/task_one.py:4:0: R0903: Too few public methods (0/2) (too-few-public-met
 Level-1/task_one.py:59:4: C0116: Missing function or method docstring (missing-function-docstring)
 Level-1/task_one.py:1:0: W0611: Unused datetime imported from datetime (unused-import)
 ************* Module task_two
+Level-2/task_two.py:13:63: C0303: Trailing whitespace (trailing-whitespace)
+Level-2/task_two.py:32:0: C0301: Line too long (103/100) (line-too-long)
+Level-2/task_two.py:48:0: C0303: Trailing whitespace (trailing-whitespace)
+Level-2/task_two.py:83:0: C0303: Trailing whitespace (trailing-whitespace)
 Level-2/task_two.py:1:0: C0114: Missing module docstring (missing-module-docstring)
-Level-2/task_two.py:19:14: E0602: Undefined variable 'Trainee' (undefined-variable)
-Level-2/task_two.py:22:27: E0602: Undefined variable 'MultipleChoiceAssessment' (undefined-variable)
-Level-2/task_two.py:24:27: E0602: Undefined variable 'TechnicalAssessment' (undefined-variable)
-Level-2/task_two.py:26:27: E0602: Undefined variable 'MultipleChoiceAssessment' (undefined-variable)
+Level-2/task_two.py:6:34: W0622: Redefining built-in 'type' (redefined-builtin)
+Level-2/task_two.py:25:4: C0116: Missing function or method docstring (missing-function-docstring)
+Level-2/task_two.py:26:11: C0121: Comparison 'self.weighting == None' should be 'self.weighting is None' (singleton-comparison)
+Level-2/task_two.py:3:0: R0903: Too few public methods (1/2) (too-few-public-methods)
+Level-2/task_two.py:69:4: C0116: Missing function or method docstring (missing-function-docstring)
+Level-2/task_two.py:75:4: C0116: Missing function or method docstring (missing-function-docstring)
+Level-2/task_two.py:75:37: W0622: Redefining built-in 'type' (redefined-builtin)
+Level-2/task_two.py:84:0: C0115: Missing class docstring (missing-class-docstring)
+Level-2/task_two.py:84:0: R0903: Too few public methods (1/2) (too-few-public-methods)
+Level-2/task_two.py:89:0: C0115: Missing class docstring (missing-class-docstring)
+Level-2/task_two.py:89:0: R0903: Too few public methods (1/2) (too-few-public-methods)
+Level-2/task_two.py:95:0: C0115: Missing class docstring (missing-class-docstring)
+Level-2/task_two.py:95:0: R0903: Too few public methods (1/2) (too-few-public-methods)
 ************* Module task_three
 Level-3/task_three.py:1:0: C0114: Missing module docstring (missing-module-docstring)
 Level-3/task_three.py:17:0: C0115: Missing class docstring (missing-class-docstring)
@@ -34,5 +47,5 @@ Level-3/task_three.py:35:23: W0621: Redefining name 'quiz' from outer scope (lin
 Level-3/task_three.py:33:0: R0903: Too few public methods (0/2) (too-few-public-methods)
 
 ------------------------------------------------------------------
-Your code has been rated at 5.47/10 (previous run: 5.47/10, +0.00)
+Your code has been rated at 7.76/10 (previous run: 7.76/10, +0.00)
 
